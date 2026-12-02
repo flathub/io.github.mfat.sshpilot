@@ -162,8 +162,8 @@ modules:
       - /share/FreeRDP
     sources:
       - type: archive
-        url: https://pub.freerdp.com/releases/freerdp-3.32.1.tar.xz
-        sha256: 4dd5bf474deff7a2a82dff7edca4ea0a608da376a9698514901feab3637711e8
+        url: https://pub.freerdp.com/releases/freerdp-3.34.1.tar.xz
+        sha256: 147b51777d32ba3ca6ced850b859b15db5582af97cd25b54d638d03216dc5216
         x-checker-data:
           type: anitya
           project-id: 10442
