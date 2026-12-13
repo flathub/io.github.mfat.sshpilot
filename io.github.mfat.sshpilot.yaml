@@ -321,5 +321,5 @@ modules:
     sources:
       - type: git
         url: "https://github.com/mfat/sshpilot.git"
-        #tag: v6.5.8
-        commit: 4a92b077f96ee1693b807e98a605dac3ae1b66e5
+        #tag: v6.5.9
+        commit: 1bb3fcd9970c8a993810c75cf25da4455d44c888
